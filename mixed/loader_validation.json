@@ -1,0 +1,275 @@
+{
+  "samples": [
+    {
+      "split": "train",
+      "episode": 0,
+      "domain": 0,
+      "frame": 0,
+      "valid_tokens": 50,
+      "prompt": "Pick up the yellow and orange tulip and place it in the vase.",
+      "cameras": 3
+    },
+    {
+      "split": "train",
+      "episode": 0,
+      "domain": 0,
+      "frame": 492,
+      "valid_tokens": 1,
+      "prompt": "Pick up the yellow and orange tulip and place it in the vase.",
+      "cameras": 3
+    },
+    {
+      "split": "train",
+      "episode": 916,
+      "domain": 0,
+      "frame": 0,
+      "valid_tokens": 50,
+      "prompt": "Pick up the yellow sunflower and place it in the vase.",
+      "cameras": 3
+    },
+    {
+      "split": "train",
+      "episode": 916,
+      "domain": 0,
+      "frame": 292,
+      "valid_tokens": 1,
+      "prompt": "Pick up the yellow sunflower and place it in the vase.",
+      "cameras": 3
+    },
+    {
+      "split": "train",
+      "episode": 908,
+      "domain": 0,
+      "frame": 0,
+      "valid_tokens": 50,
+      "prompt": "Pick up the pink and white rose and place it in the vase.",
+      "cameras": 3
+    },
+    {
+      "split": "train",
+      "episode": 908,
+      "domain": 0,
+      "frame": 175,
+      "valid_tokens": 1,
+      "prompt": "Pick up the pink and white rose and place it in the vase.",
+      "cameras": 3
+    },
+    {
+      "split": "train",
+      "episode": 917,
+      "domain": 1,
+      "frame": 0,
+      "valid_tokens": 50,
+      "prompt": "Pick up the pink and white rose and place it in the vase.",
+      "cameras": 3
+    },
+    {
+      "split": "train",
+      "episode": 917,
+      "domain": 1,
+      "frame": 80,
+      "valid_tokens": 1,
+      "prompt": "Pick up the pink and white rose and place it in the vase.",
+      "cameras": 3
+    },
+    {
+      "split": "train",
+      "episode": 1332,
+      "domain": 1,
+      "frame": 0,
+      "valid_tokens": 50,
+      "prompt": "Pick up the yellow sunflower and place it in the vase.",
+      "cameras": 3
+    },
+    {
+      "split": "train",
+      "episode": 1332,
+      "domain": 1,
+      "frame": 55,
+      "valid_tokens": 1,
+      "prompt": "Pick up the yellow sunflower and place it in the vase.",
+      "cameras": 3
+    },
+    {
+      "split": "train",
+      "episode": 1226,
+      "domain": 1,
+      "frame": 0,
+      "valid_tokens": 35,
+      "prompt": "Pick up the pink and white rose and place it in the vase.",
+      "cameras": 3
+    },
+    {
+      "split": "train",
+      "episode": 1226,
+      "domain": 1,
+      "frame": 34,
+      "valid_tokens": 1,
+      "prompt": "Pick up the pink and white rose and place it in the vase.",
+      "cameras": 3
+    },
+    {
+      "split": "val",
+      "episode": 0,
+      "domain": 0,
+      "frame": 0,
+      "valid_tokens": 50,
+      "prompt": "Pick up the yellow tulip and place it in the vase.",
+      "cameras": 3
+    },
+    {
+      "split": "val",
+      "episode": 0,
+      "domain": 0,
+      "frame": 410,
+      "valid_tokens": 1,
+      "prompt": "Pick up the yellow tulip and place it in the vase.",
+      "cameras": 3
+    },
+    {
+      "split": "val",
+      "episode": 104,
+      "domain": 0,
+      "frame": 0,
+      "valid_tokens": 50,
+      "prompt": "Pick up the white daisy spray and place it in the vase.",
+      "cameras": 3
+    },
+    {
+      "split": "val",
+      "episode": 104,
+      "domain": 0,
+      "frame": 270,
+      "valid_tokens": 1,
+      "prompt": "Pick up the white daisy spray and place it in the vase.",
+      "cameras": 3
+    },
+    {
+      "split": "val",
+      "episode": 102,
+      "domain": 0,
+      "frame": 0,
+      "valid_tokens": 50,
+      "prompt": "Pick up the pink and white rose and place it in the vase.",
+      "cameras": 3
+    },
+    {
+      "split": "val",
+      "episode": 102,
+      "domain": 0,
+      "frame": 218,
+      "valid_tokens": 1,
+      "prompt": "Pick up the pink and white rose and place it in the vase.",
+      "cameras": 3
+    },
+    {
+      "split": "val",
+      "episode": 105,
+      "domain": 1,
+      "frame": 0,
+      "valid_tokens": 50,
+      "prompt": "Pick up the pink and white rose and place it in the vase.",
+      "cameras": 3
+    },
+    {
+      "split": "val",
+      "episode": 105,
+      "domain": 1,
+      "frame": 121,
+      "valid_tokens": 1,
+      "prompt": "Pick up the pink and white rose and place it in the vase.",
+      "cameras": 3
+    },
+    {
+      "split": "val",
+      "episode": 179,
+      "domain": 1,
+      "frame": 0,
+      "valid_tokens": 50,
+      "prompt": "Pick up the red rose and place it in the vase.",
+      "cameras": 3
+    },
+    {
+      "split": "val",
+      "episode": 179,
+      "domain": 1,
+      "frame": 68,
+      "valid_tokens": 1,
+      "prompt": "Pick up the red rose and place it in the vase.",
+      "cameras": 3
+    },
+    {
+      "split": "val",
+      "episode": 153,
+      "domain": 1,
+      "frame": 0,
+      "valid_tokens": 46,
+      "prompt": "Pick up the pink and white rose and place it in the vase.",
+      "cameras": 3
+    },
+    {
+      "split": "val",
+      "episode": 153,
+      "domain": 1,
+      "frame": 45,
+      "valid_tokens": 1,
+      "prompt": "Pick up the pink and white rose and place it in the vase.",
+      "cameras": 3
+    }
+  ],
+  "norm_drift": {
+    "train": {
+      "real_action_targets": 1960153,
+      "outside_q01_q99_fraction": [
+        1.1733777924478345e-05,
+        0.000238246708292669,
+        0.0010529790276575348,
+        0.0042812984496618375,
+        0.0037690935350454787,
+        0.00409151734583984,
+        0.016307910657994553
+      ],
+      "max_abs_normalized": [
+        1.0290802941745656,
+        1.3988213729972145,
+        2.008229428814717,
+        1.9652423401795431,
+        1.8987952902758942,
+        1.8466540971441083,
+        1.479816830186817
+      ]
+    },
+    "val": {
+      "real_action_targets": 374031,
+      "outside_q01_q99_fraction": [
+        0.0009036684125112624,
+        0.0,
+        0.0012084559835949427,
+        0.005087813576949504,
+        0.0034943627667225444,
+        0.007547502747098502,
+        0.03633388676339662
+      ],
+      "max_abs_normalized": [
+        1.1219113375263814,
+        0.7786046530327024,
+        1.097530478450798,
+        1.781808126113622,
+        1.3263553647464428,
+        3.030911535865303,
+        1.3875227065687379
+      ]
+    }
+  },
+  "training_started": false,
+  "expected_sampling_mass": [
+    302973.0,
+    302973.00000000006
+  ],
+  "status": "PASS",
+  "source_parent_split_isolation": true,
+  "three_real_cameras": true,
+  "horizon": 50,
+  "relative_anchor": "current observation for whole chunk",
+  "absolute_gripper": true
+}

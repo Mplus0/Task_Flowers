@@ -1,0 +1,99 @@
+{
+  "status": "built",
+  "task_id": "Task_Flowers",
+  "base_config": "pi05_task_flowers_left_relative_three_view_v1",
+  "splits": {
+    "train": {
+      "episodes": 1333,
+      "frames": 352363,
+      "domain_frames": {
+        "0": 302973,
+        "1": 49390
+      },
+      "correction_episodes": 416
+    },
+    "val": {
+      "episodes": 180,
+      "frames": 44217,
+      "domain_frames": {
+        "0": 34899,
+        "1": 9318
+      },
+      "correction_episodes": 75
+    }
+  },
+  "domain_sample_key": "source_domain",
+  "domain_sample_weights": {
+    "0": 1.0,
+    "1": 6.134298440979955
+  },
+  "sampling": "Expected frame exposure base:human=1:1; task_index remains language identity",
+  "source_snapshot_episodes": 104,
+  "excluded": [
+    {
+      "source_key": "v4/shenzhen/2026-11-11-v4/episode_000000",
+      "reason": "operator_excluded_recording"
+    },
+    {
+      "source_key": "v4/shenzhen/2026-11-11-v4/episode_000001",
+      "reason": "operator_excluded_recording"
+    },
+    {
+      "source_key": "v4/shenzhen/2026-11-11-v4/episode_000002",
+      "reason": "operator_excluded_recording"
+    },
+    {
+      "source_key": "v4/shenzhen/2026-11-11-v4/episode_000003",
+      "reason": "operator_excluded_recording"
+    },
+    {
+      "source_key": "v4/shenzhen/2026-11-11-v4/episode_000004",
+      "reason": "operator_excluded_recording"
+    },
+    {
+      "source_key": "v4/shenzhen/2026-11-11-v4/episode_000005",
+      "reason": "operator_marked_invalid_acquisition"
+    },
+    {
+      "source_key": "v4/shenzhen/2026-11-11-v4/episode_000019",
+      "reason": "operator_marked_invalid_acquisition"
+    },
+    {
+      "source_key": "v4/shenzhen/2026-11-13-v4/episode_000010",
+      "reason": "operator_marked_invalid_acquisition"
+    },
+    {
+      "source_key": "v4/shenzhen/2026-11-13-v4/episode_000011",
+      "reason": "operator_marked_invalid_acquisition"
+    },
+    {
+      "source_key": "v4/shenzhen/2026-11-13-v4/episode_000017",
+      "reason": "operator_marked_invalid_acquisition"
+    },
+    {
+      "source_key": "v4/shenzhen/2026-11-13-v4/episode_000020",
+      "reason": "operator_marked_invalid_acquisition"
+    },
+    {
+      "source_key": "v4/shenzhen/2026-11-13-v4/episode_000033",
+      "reason": "operator_marked_invalid_acquisition"
+    }
+  ],
+  "warnings": [],
+  "base_manifest_sha256": "30b66bdedd70a8ffe255d859358fc3d5bf5be288af8fe00e9de255b5a80a879e",
+  "norm_sha256": "9854737ab07ec14438eab2fdf614bc33253d2e5deee5d53b806b00823b2e06bf",
+  "norm_policy": "Frozen from initial checkpoint; relative joint6 and absolute gripper; tail padding masked",
+  "action_horizon": 50,
+  "cameras": [
+    "observation.images.top_head",
+    "observation.images.hand_left",
+    "observation.images.hand_right"
+  ],
+  "minimum_human_frames": 1,
+  "video_mode": "source_reference",
+  "video_reencoding": false,
+  "invalid_label_semantics": "success=false -> invalid acquisition; success=true -> admitted recording, not per-subtask RL success",
+  "video_statistics": "First RGB frame, metadata only; no image norm fitted",
+  "source_mutated": false,
+  "training_submitted": false
+}

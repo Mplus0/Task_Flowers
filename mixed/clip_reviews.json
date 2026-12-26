@@ -1,0 +1,1492 @@
+{
+  "clips": {
+    "v4/shenzhen/2026-11-11-v4/episode_000006/subtask_0/frames_565_646": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000006",
+      "source_frame_start": 565,
+      "source_frame_end": 646,
+      "subtask_index": 0
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000006/subtask_3/frames_1236_1300": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000006",
+      "source_frame_start": 1236,
+      "source_frame_end": 1300,
+      "subtask_index": 3
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000006/subtask_4/frames_1961_2011": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000006",
+      "source_frame_start": 1961,
+      "source_frame_end": 2011,
+      "subtask_index": 4
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000007/subtask_2/frames_1114_1288": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000007",
+      "source_frame_start": 1114,
+      "source_frame_end": 1288,
+      "subtask_index": 2
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000007/subtask_3/frames_1878_1933": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000007",
+      "source_frame_start": 1878,
+      "source_frame_end": 1933,
+      "subtask_index": 3
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000007/subtask_4/frames_2709_2818": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000007",
+      "source_frame_start": 2709,
+      "source_frame_end": 2818,
+      "subtask_index": 4
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000008/subtask_1/frames_1065_1215": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000008",
+      "source_frame_start": 1065,
+      "source_frame_end": 1215,
+      "subtask_index": 1
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000008/subtask_2/frames_1787_1864": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000008",
+      "source_frame_start": 1787,
+      "source_frame_end": 1864,
+      "subtask_index": 2
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000008/subtask_3/frames_2508_2615": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000008",
+      "source_frame_start": 2508,
+      "source_frame_end": 2615,
+      "subtask_index": 3
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000009/subtask_0/frames_633_780": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000009",
+      "source_frame_start": 633,
+      "source_frame_end": 780,
+      "subtask_index": 0
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000009/subtask_1/frames_1520_1586": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000009",
+      "source_frame_start": 1520,
+      "source_frame_end": 1586,
+      "subtask_index": 1
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000009/subtask_2/frames_2344_2427": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000009",
+      "source_frame_start": 2344,
+      "source_frame_end": 2427,
+      "subtask_index": 2
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000009/subtask_3/frames_3155_3320": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000009",
+      "source_frame_start": 3155,
+      "source_frame_end": 3320,
+      "subtask_index": 3
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000009/subtask_3/frames_3598_3774": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000009",
+      "source_frame_start": 3598,
+      "source_frame_end": 3774,
+      "subtask_index": 3
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000010/subtask_0/frames_733_1005": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000010",
+      "source_frame_start": 733,
+      "source_frame_end": 1005,
+      "subtask_index": 0
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000010/subtask_0/frames_1271_1339": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000010",
+      "source_frame_start": 1271,
+      "source_frame_end": 1339,
+      "subtask_index": 0
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000010/subtask_1/frames_2061_2133": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000010",
+      "source_frame_start": 2061,
+      "source_frame_end": 2133,
+      "subtask_index": 1
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000010/subtask_2/frames_2927_3056": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000010",
+      "source_frame_start": 2927,
+      "source_frame_end": 3056,
+      "subtask_index": 2
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000010/subtask_2/frames_3298_3382": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000010",
+      "source_frame_start": 3298,
+      "source_frame_end": 3382,
+      "subtask_index": 2
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000010/subtask_3/frames_4026_4180": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000010",
+      "source_frame_start": 4026,
+      "source_frame_end": 4180,
+      "subtask_index": 3
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000010/subtask_3/frames_4464_4573": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000010",
+      "source_frame_start": 4464,
+      "source_frame_end": 4573,
+      "subtask_index": 3
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000010/subtask_4/frames_5217_5380": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000010",
+      "source_frame_start": 5217,
+      "source_frame_end": 5380,
+      "subtask_index": 4
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000010/subtask_4/frames_5568_5738": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000010",
+      "source_frame_start": 5568,
+      "source_frame_end": 5738,
+      "subtask_index": 4
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000011/subtask_0/frames_312_434": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000011",
+      "source_frame_start": 312,
+      "source_frame_end": 434,
+      "subtask_index": 0
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000011/subtask_0/frames_586_676": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000011",
+      "source_frame_start": 586,
+      "source_frame_end": 676,
+      "subtask_index": 0
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000011/subtask_0/frames_942_1039": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000011",
+      "source_frame_start": 942,
+      "source_frame_end": 1039,
+      "subtask_index": 0
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000011/subtask_1/frames_1515_1668": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000011",
+      "source_frame_start": 1515,
+      "source_frame_end": 1668,
+      "subtask_index": 1
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000011/subtask_1/frames_2114_2266": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000011",
+      "source_frame_start": 2114,
+      "source_frame_end": 2266,
+      "subtask_index": 1
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000011/subtask_2/frames_3024_3287": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000011",
+      "source_frame_start": 3024,
+      "source_frame_end": 3287,
+      "subtask_index": 2
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000011/subtask_3/frames_3979_4089": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000011",
+      "source_frame_start": 3979,
+      "source_frame_end": 4089,
+      "subtask_index": 3
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000011/subtask_4/frames_4481_4920": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000011",
+      "source_frame_start": 4481,
+      "source_frame_end": 4920,
+      "subtask_index": 4
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000011/subtask_4/frames_5180_5511": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000011",
+      "source_frame_start": 5180,
+      "source_frame_end": 5511,
+      "subtask_index": 4
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000012/subtask_0/frames_412_697": {
+      "decision": "exclude",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000012",
+      "source_frame_start": 412,
+      "source_frame_end": 697,
+      "subtask_index": 0
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000012/subtask_0/frames_927_1001": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000012",
+      "source_frame_start": 927,
+      "source_frame_end": 1001,
+      "subtask_index": 0
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000012/subtask_1/frames_1759_1917": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000012",
+      "source_frame_start": 1759,
+      "source_frame_end": 1917,
+      "subtask_index": 1
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000012/subtask_2/frames_2687_2819": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000012",
+      "source_frame_start": 2687,
+      "source_frame_end": 2819,
+      "subtask_index": 2
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000012/subtask_3/frames_3547_3715": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000012",
+      "source_frame_start": 3547,
+      "source_frame_end": 3715,
+      "subtask_index": 3
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000013/subtask_1/frames_567_638": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000013",
+      "source_frame_start": 567,
+      "source_frame_end": 638,
+      "subtask_index": 1
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000013/subtask_2/frames_1336_1511": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000013",
+      "source_frame_start": 1336,
+      "source_frame_end": 1511,
+      "subtask_index": 2
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000013/subtask_3/frames_2167_2343": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000013",
+      "source_frame_start": 2167,
+      "source_frame_end": 2343,
+      "subtask_index": 3
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000013/subtask_3/frames_2549_2691": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000013",
+      "source_frame_start": 2549,
+      "source_frame_end": 2691,
+      "subtask_index": 3
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000013/subtask_4/frames_3449_3683": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000013",
+      "source_frame_start": 3449,
+      "source_frame_end": 3683,
+      "subtask_index": 4
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000014/subtask_0/frames_562_621": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000014",
+      "source_frame_start": 562,
+      "source_frame_end": 621,
+      "subtask_index": 0
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000014/subtask_1/frames_1123_1389": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000014",
+      "source_frame_start": 1123,
+      "source_frame_end": 1389,
+      "subtask_index": 1
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000014/subtask_1/frames_1589_1737": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000014",
+      "source_frame_start": 1589,
+      "source_frame_end": 1737,
+      "subtask_index": 1
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000014/subtask_1/frames_2081_2180": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000014",
+      "source_frame_start": 2081,
+      "source_frame_end": 2180,
+      "subtask_index": 1
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000014/subtask_2/frames_2740_2856": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000014",
+      "source_frame_start": 2740,
+      "source_frame_end": 2856,
+      "subtask_index": 2
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000014/subtask_3/frames_3440_3528": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000014",
+      "source_frame_start": 3440,
+      "source_frame_end": 3528,
+      "subtask_index": 3
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000015/subtask_0/frames_580_633": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000015",
+      "source_frame_start": 580,
+      "source_frame_end": 633,
+      "subtask_index": 0
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000015/subtask_1/frames_1289_1396": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000015",
+      "source_frame_start": 1289,
+      "source_frame_end": 1396,
+      "subtask_index": 1
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000015/subtask_2/frames_1776_2001": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000015",
+      "source_frame_start": 1776,
+      "source_frame_end": 2001,
+      "subtask_index": 2
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000015/subtask_2/frames_2291_2487": {
+      "decision": "exclude",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000015",
+      "source_frame_start": 2291,
+      "source_frame_end": 2487,
+      "subtask_index": 2
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000015/subtask_2/frames_2765_2888": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000015",
+      "source_frame_start": 2765,
+      "source_frame_end": 2888,
+      "subtask_index": 2
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000015/subtask_3/frames_3430_3528": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000015",
+      "source_frame_start": 3430,
+      "source_frame_end": 3528,
+      "subtask_index": 3
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000015/subtask_4/frames_4268_4391": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000015",
+      "source_frame_start": 4268,
+      "source_frame_end": 4391,
+      "subtask_index": 4
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000015/subtask_5/frames_5131_5255": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000015",
+      "source_frame_start": 5131,
+      "source_frame_end": 5255,
+      "subtask_index": 5
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000016/subtask_0/frames_184_370": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000016",
+      "source_frame_start": 184,
+      "source_frame_end": 370,
+      "subtask_index": 0
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000016/subtask_0/frames_618_704": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000016",
+      "source_frame_start": 618,
+      "source_frame_end": 704,
+      "subtask_index": 0
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000016/subtask_1/frames_1276_1355": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000016",
+      "source_frame_start": 1276,
+      "source_frame_end": 1355,
+      "subtask_index": 1
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000016/subtask_2/frames_1999_2198": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000016",
+      "source_frame_start": 1999,
+      "source_frame_end": 2198,
+      "subtask_index": 2
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000016/subtask_2/frames_2500_2564": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000016",
+      "source_frame_start": 2500,
+      "source_frame_end": 2564,
+      "subtask_index": 2
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000016/subtask_3/frames_3052_3146": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000016",
+      "source_frame_start": 3052,
+      "source_frame_end": 3146,
+      "subtask_index": 3
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000016/subtask_4/frames_3844_3951": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000016",
+      "source_frame_start": 3844,
+      "source_frame_end": 3951,
+      "subtask_index": 4
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000016/subtask_5/frames_4481_4796": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000016",
+      "source_frame_start": 4481,
+      "source_frame_end": 4796,
+      "subtask_index": 5
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000016/subtask_5/frames_5092_5194": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000016",
+      "source_frame_start": 5092,
+      "source_frame_end": 5194,
+      "subtask_index": 5
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000017/subtask_0/frames_250_404": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000017",
+      "source_frame_start": 250,
+      "source_frame_end": 404,
+      "subtask_index": 0
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000017/subtask_0/frames_658_714": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000017",
+      "source_frame_start": 658,
+      "source_frame_end": 714,
+      "subtask_index": 0
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000017/subtask_2/frames_1590_1753": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000017",
+      "source_frame_start": 1590,
+      "source_frame_end": 1753,
+      "subtask_index": 2
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000017/subtask_3/frames_2325_2384": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000017",
+      "source_frame_start": 2325,
+      "source_frame_end": 2384,
+      "subtask_index": 3
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000017/subtask_4/frames_3052_3158": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000017",
+      "source_frame_start": 3052,
+      "source_frame_end": 3158,
+      "subtask_index": 4
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000017/subtask_5/frames_3778_3838": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000017",
+      "source_frame_start": 3778,
+      "source_frame_end": 3838,
+      "subtask_index": 5
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000017/subtask_6/frames_4494_4608": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000017",
+      "source_frame_start": 4494,
+      "source_frame_end": 4608,
+      "subtask_index": 6
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000018/subtask_0/frames_505_590": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000018",
+      "source_frame_start": 505,
+      "source_frame_end": 590,
+      "subtask_index": 0
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000018/subtask_1/frames_1372_1455": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000018",
+      "source_frame_start": 1372,
+      "source_frame_end": 1455,
+      "subtask_index": 1
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000018/subtask_2/frames_2015_2159": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000018",
+      "source_frame_start": 2015,
+      "source_frame_end": 2159,
+      "subtask_index": 2
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000018/subtask_2/frames_2389_2513": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000018",
+      "source_frame_start": 2389,
+      "source_frame_end": 2513,
+      "subtask_index": 2
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000018/subtask_3/frames_3247_3458": {
+      "decision": "exclude",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000018",
+      "source_frame_start": 3247,
+      "source_frame_end": 3458,
+      "subtask_index": 3
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000018/subtask_3/frames_3688_3785": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000018",
+      "source_frame_start": 3688,
+      "source_frame_end": 3785,
+      "subtask_index": 3
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000018/subtask_4/frames_4447_4603": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000018",
+      "source_frame_start": 4447,
+      "source_frame_end": 4603,
+      "subtask_index": 4
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000018/subtask_4/frames_4905_4981": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000018",
+      "source_frame_start": 4905,
+      "source_frame_end": 4981,
+      "subtask_index": 4
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000020/subtask_0/frames_644_739": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000020",
+      "source_frame_start": 644,
+      "source_frame_end": 739,
+      "subtask_index": 0
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000020/subtask_0/frames_963_1028": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000020",
+      "source_frame_start": 963,
+      "source_frame_end": 1028,
+      "subtask_index": 0
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000020/subtask_1/frames_1528_1616": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000020",
+      "source_frame_start": 1528,
+      "source_frame_end": 1616,
+      "subtask_index": 1
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000020/subtask_2/frames_2362_2442": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000020",
+      "source_frame_start": 2362,
+      "source_frame_end": 2442,
+      "subtask_index": 2
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000020/subtask_3/frames_3242_3324": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000020",
+      "source_frame_start": 3242,
+      "source_frame_end": 3324,
+      "subtask_index": 3
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000021/subtask_0/frames_287_373": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000021",
+      "source_frame_start": 287,
+      "source_frame_end": 373,
+      "subtask_index": 0
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000021/subtask_0/frames_693_779": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000021",
+      "source_frame_start": 693,
+      "source_frame_end": 779,
+      "subtask_index": 0
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000021/subtask_1/frames_1309_1471": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000021",
+      "source_frame_start": 1309,
+      "source_frame_end": 1471,
+      "subtask_index": 1
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000021/subtask_1/frames_1774_1871": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000021",
+      "source_frame_start": 1774,
+      "source_frame_end": 1871,
+      "subtask_index": 1
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000021/subtask_2/frames_2533_2638": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000021",
+      "source_frame_start": 2533,
+      "source_frame_end": 2638,
+      "subtask_index": 2
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000021/subtask_3/frames_3378_3478": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000021",
+      "source_frame_start": 3378,
+      "source_frame_end": 3478,
+      "subtask_index": 3
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000022/subtask_0/frames_577_661": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000022",
+      "source_frame_start": 577,
+      "source_frame_end": 661,
+      "subtask_index": 0
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000022/subtask_1/frames_1047_1305": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000022",
+      "source_frame_start": 1047,
+      "source_frame_end": 1305,
+      "subtask_index": 1
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000022/subtask_1/frames_1601_1699": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000022",
+      "source_frame_start": 1601,
+      "source_frame_end": 1699,
+      "subtask_index": 1
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000022/subtask_2/frames_2283_2286": {
+      "decision": "exclude",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000022",
+      "source_frame_start": 2283,
+      "source_frame_end": 2286,
+      "subtask_index": 2
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000022/subtask_2/frames_2648_2860": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000022",
+      "source_frame_start": 2648,
+      "source_frame_end": 2860,
+      "subtask_index": 2
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000022/subtask_3/frames_3732_3825": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000022",
+      "source_frame_start": 3732,
+      "source_frame_end": 3825,
+      "subtask_index": 3
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000023/subtask_0/frames_760_763": {
+      "decision": "exclude",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000023",
+      "source_frame_start": 760,
+      "source_frame_end": 763,
+      "subtask_index": 0
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000023/subtask_1/frames_1371_1481": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000023",
+      "source_frame_start": 1371,
+      "source_frame_end": 1481,
+      "subtask_index": 1
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000023/subtask_2/frames_1945_2104": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000023",
+      "source_frame_start": 1945,
+      "source_frame_end": 2104,
+      "subtask_index": 2
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000023/subtask_2/frames_2376_2469": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000023",
+      "source_frame_start": 2376,
+      "source_frame_end": 2469,
+      "subtask_index": 2
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000023/subtask_3/frames_3179_3292": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000023",
+      "source_frame_start": 3179,
+      "source_frame_end": 3292,
+      "subtask_index": 3
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000024/subtask_0/frames_567_654": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000024",
+      "source_frame_start": 567,
+      "source_frame_end": 654,
+      "subtask_index": 0
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000024/subtask_1/frames_1334_1488": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000024",
+      "source_frame_start": 1334,
+      "source_frame_end": 1488,
+      "subtask_index": 1
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000024/subtask_2/frames_2042_2168": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000024",
+      "source_frame_start": 2042,
+      "source_frame_end": 2168,
+      "subtask_index": 2
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000024/subtask_2/frames_2458_2548": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000024",
+      "source_frame_start": 2458,
+      "source_frame_end": 2548,
+      "subtask_index": 2
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000024/subtask_3/frames_3264_3415": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000024",
+      "source_frame_start": 3264,
+      "source_frame_end": 3415,
+      "subtask_index": 3
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000025/subtask_0/frames_653_902": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000025",
+      "source_frame_start": 653,
+      "source_frame_end": 902,
+      "subtask_index": 0
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000025/subtask_1/frames_1552_1715": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000025",
+      "source_frame_start": 1552,
+      "source_frame_end": 1715,
+      "subtask_index": 1
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000025/subtask_2/frames_2299_2424": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000025",
+      "source_frame_start": 2299,
+      "source_frame_end": 2424,
+      "subtask_index": 2
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000025/subtask_3/frames_3086_3199": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000025",
+      "source_frame_start": 3086,
+      "source_frame_end": 3199,
+      "subtask_index": 3
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000026/subtask_0/frames_573_670": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000026",
+      "source_frame_start": 573,
+      "source_frame_end": 670,
+      "subtask_index": 0
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000026/subtask_1/frames_1218_1425": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000026",
+      "source_frame_start": 1218,
+      "source_frame_end": 1425,
+      "subtask_index": 1
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000026/subtask_1/frames_1738_1862": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000026",
+      "source_frame_start": 1738,
+      "source_frame_end": 1862,
+      "subtask_index": 1
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000026/subtask_2/frames_2599_2850": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000026",
+      "source_frame_start": 2599,
+      "source_frame_end": 2850,
+      "subtask_index": 2
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000026/subtask_3/frames_3488_3576": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000026",
+      "source_frame_start": 3488,
+      "source_frame_end": 3576,
+      "subtask_index": 3
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000027/subtask_0/frames_533_741": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000027",
+      "source_frame_start": 533,
+      "source_frame_end": 741,
+      "subtask_index": 0
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000027/subtask_1/frames_1271_1337": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000027",
+      "source_frame_start": 1271,
+      "source_frame_end": 1337,
+      "subtask_index": 1
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000027/subtask_2/frames_1861_1947": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000027",
+      "source_frame_start": 1861,
+      "source_frame_end": 1947,
+      "subtask_index": 2
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000027/subtask_3/frames_2519_2621": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000027",
+      "source_frame_start": 2519,
+      "source_frame_end": 2621,
+      "subtask_index": 3
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000028/subtask_0/frames_439_538": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000028",
+      "source_frame_start": 439,
+      "source_frame_end": 538,
+      "subtask_index": 0
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000028/subtask_1/frames_1080_1196": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000028",
+      "source_frame_start": 1080,
+      "source_frame_end": 1196,
+      "subtask_index": 1
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000028/subtask_2/frames_1908_2058": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000028",
+      "source_frame_start": 1908,
+      "source_frame_end": 2058,
+      "subtask_index": 2
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000028/subtask_3/frames_2750_2942": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000028",
+      "source_frame_start": 2750,
+      "source_frame_end": 2942,
+      "subtask_index": 3
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000029/subtask_0/frames_217_381": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000029",
+      "source_frame_start": 217,
+      "source_frame_end": 381,
+      "subtask_index": 0
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000029/subtask_0/frames_623_698": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000029",
+      "source_frame_start": 623,
+      "source_frame_end": 698,
+      "subtask_index": 0
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000029/subtask_1/frames_1156_1241": {
+      "decision": "exclude",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000029",
+      "source_frame_start": 1156,
+      "source_frame_end": 1241,
+      "subtask_index": 1
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000029/subtask_1/frames_1477_1576": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000029",
+      "source_frame_start": 1477,
+      "source_frame_end": 1576,
+      "subtask_index": 1
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000029/subtask_2/frames_2076_2218": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000029",
+      "source_frame_start": 2076,
+      "source_frame_end": 2218,
+      "subtask_index": 2
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000029/subtask_3/frames_2922_3064": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000029",
+      "source_frame_start": 2922,
+      "source_frame_end": 3064,
+      "subtask_index": 3
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000029/subtask_3/frames_3276_3347": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000029",
+      "source_frame_start": 3276,
+      "source_frame_end": 3347,
+      "subtask_index": 3
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000030/subtask_0/frames_589_707": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000030",
+      "source_frame_start": 589,
+      "source_frame_end": 707,
+      "subtask_index": 0
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000030/subtask_1/frames_1507_1612": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000030",
+      "source_frame_start": 1507,
+      "source_frame_end": 1612,
+      "subtask_index": 1
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000030/subtask_2/frames_2160_2292": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000030",
+      "source_frame_start": 2160,
+      "source_frame_end": 2292,
+      "subtask_index": 2
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000030/subtask_3/frames_3176_3272": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000030",
+      "source_frame_start": 3176,
+      "source_frame_end": 3272,
+      "subtask_index": 3
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000031/subtask_0/frames_417_596": {
+      "decision": "exclude",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000031",
+      "source_frame_start": 417,
+      "source_frame_end": 596,
+      "subtask_index": 0
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000031/subtask_0/frames_898_968": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000031",
+      "source_frame_start": 898,
+      "source_frame_end": 968,
+      "subtask_index": 0
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000031/subtask_3/frames_2632_3051": {
+      "decision": "exclude",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000031",
+      "source_frame_start": 2632,
+      "source_frame_end": 3051,
+      "subtask_index": 3
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000031/subtask_3/frames_3245_3339": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000031",
+      "source_frame_start": 3245,
+      "source_frame_end": 3339,
+      "subtask_index": 3
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000032/subtask_0/frames_588_653": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000032",
+      "source_frame_start": 588,
+      "source_frame_end": 653,
+      "subtask_index": 0
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000032/subtask_1/frames_1189_1320": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000032",
+      "source_frame_start": 1189,
+      "source_frame_end": 1320,
+      "subtask_index": 1
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000032/subtask_1/frames_1754_1801": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000032",
+      "source_frame_start": 1754,
+      "source_frame_end": 1801,
+      "subtask_index": 1
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000032/subtask_2/frames_2745_3074": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000032",
+      "source_frame_start": 2745,
+      "source_frame_end": 3074,
+      "subtask_index": 2
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000032/subtask_3/frames_3520_3740": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000032",
+      "source_frame_start": 3520,
+      "source_frame_end": 3740,
+      "subtask_index": 3
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000032/subtask_3/frames_4036_4175": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000032",
+      "source_frame_start": 4036,
+      "source_frame_end": 4175,
+      "subtask_index": 3
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000033/subtask_0/frames_589_760": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000033",
+      "source_frame_start": 589,
+      "source_frame_end": 760,
+      "subtask_index": 0
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000033/subtask_1/frames_1530_1621": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000033",
+      "source_frame_start": 1530,
+      "source_frame_end": 1621,
+      "subtask_index": 1
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000033/subtask_2/frames_2217_2320": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000033",
+      "source_frame_start": 2217,
+      "source_frame_end": 2320,
+      "subtask_index": 2
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000033/subtask_3/frames_3066_3177": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000033",
+      "source_frame_start": 3066,
+      "source_frame_end": 3177,
+      "subtask_index": 3
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000034/subtask_1/frames_842_952": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000034",
+      "source_frame_start": 842,
+      "source_frame_end": 952,
+      "subtask_index": 1
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000034/subtask_2/frames_1530_1616": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000034",
+      "source_frame_start": 1530,
+      "source_frame_end": 1616,
+      "subtask_index": 2
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000034/subtask_5/frames_2506_2829": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000034",
+      "source_frame_start": 2506,
+      "source_frame_end": 2829,
+      "subtask_index": 5
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000034/subtask_5/frames_3185_3260": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000034",
+      "source_frame_start": 3185,
+      "source_frame_end": 3260,
+      "subtask_index": 5
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000034/subtask_6/frames_4042_4121": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000034",
+      "source_frame_start": 4042,
+      "source_frame_end": 4121,
+      "subtask_index": 6
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000035/subtask_0/frames_470_543": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000035",
+      "source_frame_start": 470,
+      "source_frame_end": 543,
+      "subtask_index": 0
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000035/subtask_1/frames_1115_1198": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000035",
+      "source_frame_start": 1115,
+      "source_frame_end": 1198,
+      "subtask_index": 1
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000035/subtask_3/frames_2112_2277": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000035",
+      "source_frame_start": 2112,
+      "source_frame_end": 2277,
+      "subtask_index": 3
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000035/subtask_3/frames_2537_2637": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000035",
+      "source_frame_start": 2537,
+      "source_frame_end": 2637,
+      "subtask_index": 3
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000035/subtask_4/frames_3485_3925": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000035",
+      "source_frame_start": 3485,
+      "source_frame_end": 3925,
+      "subtask_index": 4
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000036/subtask_0/frames_535_596": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000036",
+      "source_frame_start": 535,
+      "source_frame_end": 596,
+      "subtask_index": 0
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000036/subtask_1/frames_1210_1286": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000036",
+      "source_frame_start": 1210,
+      "source_frame_end": 1286,
+      "subtask_index": 1
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000036/subtask_2/frames_2062_2184": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000036",
+      "source_frame_start": 2062,
+      "source_frame_end": 2184,
+      "subtask_index": 2
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000036/subtask_3/frames_2936_3252": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000036",
+      "source_frame_start": 2936,
+      "source_frame_end": 3252,
+      "subtask_index": 3
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000036/subtask_3/frames_3548_3699": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000036",
+      "source_frame_start": 3548,
+      "source_frame_end": 3699,
+      "subtask_index": 3
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000037/subtask_0/frames_556_613": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000037",
+      "source_frame_start": 556,
+      "source_frame_end": 613,
+      "subtask_index": 0
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000037/subtask_1/frames_1623_1665": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000037",
+      "source_frame_start": 1623,
+      "source_frame_end": 1665,
+      "subtask_index": 1
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000037/subtask_2/frames_2297_2377": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000037",
+      "source_frame_start": 2297,
+      "source_frame_end": 2377,
+      "subtask_index": 2
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000037/subtask_3/frames_2985_3103": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000037",
+      "source_frame_start": 2985,
+      "source_frame_end": 3103,
+      "subtask_index": 3
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000038/subtask_0/frames_511_592": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000038",
+      "source_frame_start": 511,
+      "source_frame_end": 592,
+      "subtask_index": 0
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000038/subtask_1/frames_1272_1399": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000038",
+      "source_frame_start": 1272,
+      "source_frame_end": 1399,
+      "subtask_index": 1
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000038/subtask_1/frames_1689_1762": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000038",
+      "source_frame_start": 1689,
+      "source_frame_end": 1762,
+      "subtask_index": 1
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000038/subtask_2/frames_2190_2351": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000038",
+      "source_frame_start": 2190,
+      "source_frame_end": 2351,
+      "subtask_index": 2
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000038/subtask_2/frames_2599_2689": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000038",
+      "source_frame_start": 2599,
+      "source_frame_end": 2689,
+      "subtask_index": 2
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000038/subtask_3/frames_3375_3427": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000038",
+      "source_frame_start": 3375,
+      "source_frame_end": 3427,
+      "subtask_index": 3
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000039/subtask_0/frames_454_498": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000039",
+      "source_frame_start": 454,
+      "source_frame_end": 498,
+      "subtask_index": 0
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000039/subtask_1/frames_1292_1392": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000039",
+      "source_frame_start": 1292,
+      "source_frame_end": 1392,
+      "subtask_index": 1
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000039/subtask_2/frames_1940_1996": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000039",
+      "source_frame_start": 1940,
+      "source_frame_end": 1996,
+      "subtask_index": 2
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000039/subtask_3/frames_2964_3176": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000039",
+      "source_frame_start": 2964,
+      "source_frame_end": 3176,
+      "subtask_index": 3
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000040/subtask_0/frames_519_565": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000040",
+      "source_frame_start": 519,
+      "source_frame_end": 565,
+      "subtask_index": 0
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000040/subtask_1/frames_1269_1344": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000040",
+      "source_frame_start": 1269,
+      "source_frame_end": 1344,
+      "subtask_index": 1
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000040/subtask_2/frames_1862_1915": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000040",
+      "source_frame_start": 1862,
+      "source_frame_end": 1915,
+      "subtask_index": 2
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000041/subtask_0/frames_746_804": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000041",
+      "source_frame_start": 746,
+      "source_frame_end": 804,
+      "subtask_index": 0
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000041/subtask_1/frames_1634_1763": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000041",
+      "source_frame_start": 1634,
+      "source_frame_end": 1763,
+      "subtask_index": 1
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000041/subtask_2/frames_2377_2453": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000041",
+      "source_frame_start": 2377,
+      "source_frame_end": 2453,
+      "subtask_index": 2
+    },
+    "v4/shenzhen/2026-11-11-v4/episode_000041/subtask_3/frames_3037_3133": {
+      "decision": "keep",
+      "reason": "",
+      "source_parent": "v4/shenzhen/2026-11-11-v4/episode_000041",
+      "source_frame_start": 3037,
+      "source_frame_end": 3133,
+      "subtask_index": 3
+    },
+    "v4/shenzhen/2026-11-13-v4/episode_000000/subtask_0/frames_1204_1266": {
+      "decision": "exclude",
+      "reason": "指令为黄色向日葵，但三视角关键帧确认实际操作黄色郁金香；排除这段62帧人工纠正，保留同一录制中的其他纠正。",
+      "source_parent": "v4/shenzhen/2026-11-13-v4/episode_000000",
+      "source_frame_start": 1204,
+      "source_frame_end": 1266,
+      "subtask_index": 0
+    }
+  }
+}

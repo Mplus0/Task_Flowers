@@ -1,0 +1,52 @@
+{
+  "invalid_when_success_false": true,
+  "early_review_leaf": "2026-11-11-v4",
+  "early_review_count": 10,
+  "episodes": {
+    "2026-11-11-v4/episode_000000": {
+      "decision": "exclude",
+      "reason": ""
+    },
+    "2026-11-11-v4/episode_000001": {
+      "decision": "exclude",
+      "reason": ""
+    },
+    "2026-11-11-v4/episode_000002": {
+      "decision": "exclude",
+      "reason": ""
+    },
+    "2026-11-11-v4/episode_000003": {
+      "decision": "exclude",
+      "reason": ""
+    },
+    "2026-11-11-v4/episode_000004": {
+      "decision": "exclude",
+      "reason": ""
+    },
+    "2026-11-11-v4/episode_000005": {
+      "decision": "exclude",
+      "reason": ""
+    },
+    "2026-11-11-v4/episode_000006": {
+      "decision": "keep",
+      "reason": ""
+    },
+    "2026-11-11-v4/episode_000007": {
+      "decision": "keep",
+      "reason": ""
+    },
+    "2026-11-11-v4/episode_000008": {
+      "decision": "keep",
+      "reason": ""
+    },
+    "2026-11-11-v4/episode_000009": {
+      "decision": "keep",
+      "reason": ""
+    },
+    "2026-11-13-v4/episode_000000": {
+      "decision": "keep",
+      "reason": ""
+    }
+  },
+  "later_recordings": "Process finalized valid recordings normally; only explicit exclusions and invalid acquisition labels are rejected."
+}

@@ -1,0 +1,5 @@
+﻿dataset,episodes,frames,parquet,video_references,distinct_source_videos,original_parquet_and_video_bytes,included_episodes,included_videos
+baseline,378,143037,378,1134,1134,1446320619,378,1134
+expert,1022,337872,1022,3066,3066,3615204543,1022,3066
+dagger,491,58708,491,1473,312,2161755882,491,312
+mixed,1513,396580,1513,4539,3378,5776960425,1513,3378

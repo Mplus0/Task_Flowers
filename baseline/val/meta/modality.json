@@ -1,0 +1,39 @@
+{
+  "embodiment_id": "piper",
+  "state": {
+    "left_joint_position": {
+      "start": 0,
+      "end": 6
+    },
+    "left_gripper_position": {
+      "start": 6,
+      "end": 7
+    }
+  },
+  "action": {
+    "left_joint_position": {
+      "start": 0,
+      "end": 6
+    },
+    "left_gripper_position": {
+      "start": 6,
+      "end": 7
+    }
+  },
+  "video": {
+    "top_head": {
+      "original_key": "observation.images.top_head"
+    },
+    "hand_left": {
+      "original_key": "observation.images.hand_left"
+    },
+    "hand_right": {
+      "original_key": "observation.images.hand_right"
+    }
+  },
+  "annotation": {
+    "human.task_description": {
+      "original_key": "task_index"
+    }
+  }
+}
